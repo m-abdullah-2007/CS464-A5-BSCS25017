@@ -2019,6 +2019,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: HUD
       objectReference: {fileID: 0}
+    - target: {fileID: 7433003947573621688, guid: e509645479df98e4fa1dee41ca416deb, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -150
+      objectReference: {fileID: 0}
     - target: {fileID: 8003228307146530438, guid: e509645479df98e4fa1dee41ca416deb, type: 3}
       propertyPath: m_Pivot.x
       value: 0
