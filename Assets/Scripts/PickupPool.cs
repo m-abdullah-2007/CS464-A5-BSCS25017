@@ -20,7 +20,12 @@ public class PickupPool : MonoBehaviour
         }
     }
 
-    PickupSpin Make() { return Instantiate(prefab, transform); }
+    PickupSpin Make()
+    {
+        var item = Instantiate(prefab, transform);
+        item.SetPool(this);
+        return item;
+    }
 
     public PickupSpin Rent(Vector3 position, float phase)
     {

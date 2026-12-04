@@ -13,7 +13,7 @@ public class Magnet : MonoBehaviour
         Collider[] near = Physics.OverlapSphere(transform.position, radius);
         foreach (Collider c in near)
         {
-            if (!c.TryGetComponent<Coin>(out _)) continue;
+            if (!c.TryGetComponent<Coin>(out _) && !c.TryGetComponent<PickupSpin>(out _)) continue;
             c.transform.position = Vector3.MoveTowards(
                 c.transform.position, transform.position, pull * Time.fixedDeltaTime);
         }
